@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Exmade Hub v2</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="top-bar">
+    <img src="IMG_7877.png" alt="Profile" class="profile-img" />
+    <select id="themeSelector">
+      <option value="purple">Purple</option>
+      <option value="black">Black</option>
+      <option value="white">White</option>
+    </select>
+  </div>
+
+  <div id="mainMenu" class="menu active">
+    <h1>Exmade Hub</h1>
+    <button onclick="openMenu('methodsMenu')">Methods</button>
+    <a href="https://discord.gg/WA2bUWCZJD" target="_blank"><button>Discord</button></a>
+  </div>
+
+  <div id="methodsMenu" class="menu">
+    <button class="back-btn" onclick="goBack()">← Back</button>
+    <h2>Methods</h2>
+    <a href="https://logged.tg/tools/refresher" target="_blank"><button>Cookie Refresher</button></a>
+    <a href="https://www.logged.tg/auth/exmade" target="_blank"><button>Beam No.1</button></a>
+    <a href="https://immortal.st/dashboard" target="_blank"><button>Beam No.2 (Best)</button></a>
+    <a href="https://dsprs.vercel.app/hyperlink" target="_blank"><button>Hyperlink Gen</button></a>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
